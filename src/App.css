@@ -1,0 +1,86 @@
+/* App-level styles */
+.App {
+  min-height: 100vh;
+}
+
+/* Font family helpers */
+.font-syne {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-manrope {
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Card dimensions */
+.h-30 {
+  height: 7.5rem; /* 120px */
+}
+
+.h-42 {
+  height: 10.5rem; /* 168px */
+}
+
+.h-54 {
+  height: 13.5rem; /* 216px */
+}
+
+.h-21 {
+  height: 5.25rem; /* 84px */
+}
+
+.w-30 {
+  width: 7.5rem;
+}
+
+/* Card flip styles - ensure proper 3D transforms */
+.card-container {
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-flipped > .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card-back {
+  transform: rotateY(0deg);
+  z-index: 2;
+}
+
+.card-front {
+  transform: rotateY(180deg);
+  z-index: 1;
+}
+
+/* Ensure SVG fills container */
+.card-back svg,
+.card-front svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Fix for card aspect ratio */
+.card-container > .card-inner > div {
+  width: 100%;
+  height: 100%;
+}

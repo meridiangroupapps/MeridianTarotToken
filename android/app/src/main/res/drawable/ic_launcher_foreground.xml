@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Moon crescent -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M54,24 A30,30 0 1,1 54,84 A24,24 0 1,0 54,24"/>
+    
+    <!-- Stars -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M78,30 L80,34 L84,34 L81,37 L82,41 L78,38 L74,41 L75,37 L72,34 L76,34 Z"/>
+    
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M85,50 L86,52 L88,52 L86.5,53.5 L87,56 L85,54.5 L83,56 L83.5,53.5 L82,52 L84,52 Z"/>
+    
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M75,65 L76,67 L78,67 L76.5,68.5 L77,71 L75,69.5 L73,71 L73.5,68.5 L72,67 L74,67 Z"/>
+</vector>
